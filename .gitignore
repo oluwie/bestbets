@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase local CLI state
+supabase/.branches/
+supabase/.temp/
+
+# Editor / local tooling
+.vscode/
+.idea/
+.claude/settings.local.json
