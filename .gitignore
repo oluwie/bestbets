@@ -16,3 +16,6 @@ supabase/.temp/
 .vscode/
 .idea/
 .claude/settings.local.json
+
+# MCP config (contains Supabase access token)
+.mcp.json
